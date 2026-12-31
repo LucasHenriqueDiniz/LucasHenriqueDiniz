@@ -1,0 +1,2832 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="svg-main" width="830" height="350" class="full default flex flex-col relative"><foreignObject width="100%" height="100%"><div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink"><style>
+    #svg-main {
+  --default-color-surface: #ffffff;
+  --default-color-background: #ffffff;
+  --default-color-default: #717e8a;
+  --default-color-success: #2da44e;
+  --default-color-muted: rgba(112, 125, 137, 0.97);
+  --default-color-muted-light: rgba(112, 125, 137, 0.97);
+  --default-color-raw: #717e8a;
+  --default-color-highlight: #FF7A3D;
+  --default-surface-text: #1f2328;
+  --default-surface-muted: #59636e;
+  --default-surface-muted-light: #656d76;
+    }
+  </style><style>
+
+
+
+
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(data:font/woff2;base64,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) format('woff2');
+}
+/* Default Style CSS */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Links: a card is an image, so a link only carries its text. Without this the
+   browser's own link style applied, blue (rgb 0 0 238) and underlined, to every link
+   in a card: GitHub repositories, activity, people and gists, the 16Personalities
+   link. :where() keeps it at zero specificity, so a class that colors a link wins. */
+:where(#svg-main a) {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Container */
+#svg-main .default-container {
+  --font-family: Poppins, sans-serif;
+  font-family: Poppins, sans-serif;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Ensure foreignObject content doesn't overflow */
+#svg-main foreignObject {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#svg-main foreignObject > div {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Section styles for plugins */
+#svg-main section {
+  width: 100%;
+  max-width: 100%;
+  padding: 0 8px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* A plugin that wraps its sections in one of its own padded them twice: 16px from the card's
+   edge where the others have 8, and two cards one above the other did not line up. */
+#svg-main section section {
+  padding: 0;
+}
+
+/* Plugin CSS Classes - Using CSS theme variables */
+#svg-main .text-default-muted {
+  color: var(--default-color-muted) !important;
+}
+
+#svg-main .text-default-muted-light {
+  color: var(--default-color-muted-light) !important;
+}
+
+#svg-main .text-default-highlight {
+  color: var(--default-color-highlight) !important;
+}
+
+#svg-main .text-default-raw {
+  color: var(--default-color-raw) !important;
+}
+
+#svg-main .text-default-success {
+  color: var(--default-color-success) !important;
+}
+
+#svg-main .text-default-fg {
+  color: var(--default-color-default) !important;
+}
+
+#svg-main .text-default-text {
+  color: var(--default-color-default) !important;
+}
+
+#svg-main .text-default-link {
+  color: var(--default-color-highlight) !important;
+}
+
+#svg-main .bg-default-highlight {
+  background-color: var(--default-color-highlight) !important;
+}
+
+#svg-main .bg-default-surface {
+  background-color: var(--default-color-surface) !important;
+}
+
+/* A block with the theme's surface behind it. Its text answers to that surface, not to
+   the page: see withSurfaceText in themes/theme-utils.ts. */
+#svg-main .default-on-surface {
+  --default-color-default: var(--default-surface-text);
+  --default-color-raw: var(--default-surface-text);
+  --default-color-muted: var(--default-surface-muted);
+  --default-color-muted-light: var(--default-surface-muted-light);
+  background-color: var(--default-color-surface);
+}
+
+/* :where() so a class that colors the block wins, like text-white on the gradient banner. */
+:where(#svg-main .default-on-surface) {
+  color: var(--default-surface-text);
+}
+
+#svg-main .bg-default-muted {
+  background-color: var(--default-color-muted) !important;
+}
+
+#svg-main .bg-default-muted\/10 {
+  background-color: color-mix(in srgb, var(--default-color-muted) 10%, transparent) !important;
+}
+
+#svg-main .bg-default-muted\/20 {
+  background-color: color-mix(in srgb, var(--default-color-muted) 20%, transparent) !important;
+}
+
+#svg-main .bg-default-15 {
+  background-color: color-mix(in srgb, var(--default-color-highlight) 15%, transparent) !important;
+}
+
+#svg-main .border-default-highlight {
+  border-color: var(--default-color-highlight) !important;
+}
+
+#svg-main .border-default-highlight-50 {
+  border-color: color-mix(in srgb, var(--default-color-highlight) 50%, transparent) !important;
+}
+
+#svg-main .border-default-border {
+  border-color: color-mix(in srgb, var(--default-color-muted) 30%, transparent) !important;
+}
+
+#svg-main .border-default-border\/50 {
+  border-color: color-mix(in srgb, var(--default-color-muted) 50%, transparent) !important;
+}
+
+#svg-main .hover\:bg-default-hover:hover {
+  background-color: color-mix(in srgb, var(--default-color-highlight) 10%, transparent) !important;
+}
+
+#svg-main .hover\:border-default-highlight:hover {
+  border-color: var(--default-color-highlight) !important;
+}
+
+#svg-main .fill-default-highlight {
+  fill: var(--default-color-highlight) !important;
+}
+
+#svg-main .text-default {
+  color: var(--default-color-default) !important;
+}
+
+/* Image Square Container Classes */
+#svg-main .image-square-container-50 {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  border-radius: 0.375rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#svg-main .image-square-container-60 {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 0.375rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#svg-main .image-square-container-75 {
+  width: 75px;
+  height: 75px;
+  flex-shrink: 0;
+  border-radius: 0.375rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#svg-main .image-square-container-100 {
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+  border-radius: 0.375rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#svg-main .image-square-container-200 {
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+  border-radius: 0.375rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#svg-main .image-square-container-50 img,
+#svg-main .image-square-container-60 img,
+#svg-main .image-square-container-75 img,
+#svg-main .image-square-container-100 img,
+#svg-main .image-square-container-200 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Image classes for direct use (not in containers) */
+#svg-main .image-portrait {
+  width: 75px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 0.375rem;
+  flex-shrink: 0;
+}
+
+#svg-main .image-square {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.375rem;
+}
+
+/* Favorite Container - used as image container with overlay */
+#svg-main .favorite-container {
+  position: relative;
+  width: 75px;
+  height: 120px;
+  flex-shrink: 0;
+  border-radius: 0.375rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Favorite Container when used in simple grid (portrait images) */
+#svg-main .favorite-container img.image-portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Favorite Overlay */
+#svg-main .favorite-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 40px;
+  font-weight: 500;
+}
+
+#svg-main .favorite-overlay * {
+  color: white !important;
+}
+
+/* Favorite Overlay Simple - smaller for image grid */
+#svg-main .favorite-overlay-simple {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 0.25rem 0.375rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  font-weight: 500;
+  font-size: 0.625rem;
+  line-height: 1;
+}
+
+#svg-main .favorite-overlay-simple * {
+  color: white !important;
+  /* `overflow: hidden` clips at the line's box: at 1 it cut the tails of g and y. */
+  line-height: 1.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Additional plugin utilities */
+#svg-main .items-baseline {
+  align-items: baseline;
+}
+
+#svg-main .shrink-0 {
+  flex-shrink: 0;
+}
+
+#svg-main .grid-cols-\[auto_auto_min-content\] {
+  grid-template-columns: auto auto min-content;
+}
+
+#svg-main .grid-cols-\[75px_1fr\] {
+  grid-template-columns: 75px 1fr;
+}
+
+#svg-main .h-\[50px\] {
+  height: 50px;
+}
+
+#svg-main .rounded-2xl {
+  border-radius: 1rem;
+}
+
+#svg-main .shadow-md {
+  box-shadow:
+    0 4px 6px -1px rgb(0 0 0 / 0.1),
+    0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+#svg-main .h-\[15px\] {
+  height: 15px;
+}
+
+#svg-main .leading-none {
+  line-height: 1;
+}
+
+#svg-main .text-overflow {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#svg-main .sm-text {
+  font-size: 0.875rem;
+}
+
+#svg-main .md-2-text {
+  font-size: 0.875rem;
+}
+
+#svg-main .text-md {
+  font-size: 1rem;
+}
+
+#svg-main .no-underline {
+  text-decoration: none;
+}
+
+#svg-main .align-center {
+  align-items: center;
+}
+
+#svg-main .text-bold {
+  font-weight: 700;
+}
+
+/* Line clamp utilities */
+#svg-main .line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Synopsis text */
+#svg-main .synopsis-text {
+  font-size: 12px;
+  line-height: 1.25rem;
+  color: var(--default-color-muted);
+}
+
+#svg-main .bg-black\/25 {
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+/* Grid utilities are now auto-generated by Tailwind CSS */
+/* Use Tailwind classes like: grid-cols-10 half:grid-cols-5 */
+
+/* Half-mode variant classes are now auto-generated by Tailwind CSS */
+/* Use Tailwind classes like: half:grid-cols-5, half:flex-col, etc. */
+
+/* Ensure all content respects half mode width */
+#svg-main.half * {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#svg-main.half .default-container {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+#svg-main.half section {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+/* Min height utilities */
+#svg-main .min-h-100 {
+  min-height: 100px;
+}
+
+/* Grid span utilities */
+#svg-main .col-span-2 {
+  grid-column: span 2 / span 2;
+}
+
+#svg-main .row-span-2 {
+  grid-row: span 2 / span 2;
+}
+
+/* Width utilities */
+#svg-main .w-auto {
+  width: auto;
+}
+
+#svg-main .min-w-0 {
+  min-width: 0;
+}
+
+/* Ensure grid items with span take full space */
+#svg-main .col-span-2.row-span-2 {
+  width: 100%;
+  height: 100%;
+}
+
+/* Tailwind utility classes are now auto-generated by generate-tailwind-css script */
+/* See src/styles/shared.css for all Tailwind utilities */
+
+/* Duolingo Plugin Styles */
+/*
+ * A mascote de fundo é pintada como background, e não como uma imagem escalada.
+ * O visual é o mesmo, mas um background nunca escapa da caixa do elemento: o
+ * `transform: scale(1.5)` que existia aqui deixava a caixa geométrica 1,5x maior
+ * que o card (568px dentro de 379px), visível para quem lê getBoundingClientRect.
+ *
+ * `background-size: 150% auto` reproduz o antigo `object-fit: cover` + `scale(1.5)`:
+ * o cover era dominado pela largura, então 150% da largura da caixa com a altura
+ * pelo aspect ratio dá exatamente o mesmo enquadramento, em half e em full.
+ *
+ * Atenção: este CSS é embutido dentro do SVG, que é XML — nada de sinais de menor
+ * ou maior nos comentários, nem em nome de tag, ou o SVG inteiro deixa de parsear.
+ */
+#svg-main .duolingo-mascot-decoration {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.15;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-size: 150% auto;
+  background-position: center center;
+}
+
+#svg-main .duolingo-streak-card {
+  position: relative;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  overflow: hidden;
+  min-height: 80px;
+}
+
+#svg-main .duolingo-streak-card[data-intensity="low"] {
+  background: linear-gradient(135deg, #89e219 0%, #a8f03a 100%);
+  border: 2px solid #58cc02;
+}
+
+#svg-main .duolingo-streak-card[data-intensity="medium"] {
+  background: linear-gradient(135deg, #58cc02 0%, #89e219 100%);
+  border: 2px solid #4bb800;
+}
+
+#svg-main .duolingo-streak-card[data-intensity="high"] {
+  background: linear-gradient(135deg, #ffc800 0%, #ffd633 100%);
+  border: 2px solid #ffb300;
+}
+
+#svg-main .duolingo-streak-card[data-intensity="legendary"] {
+  background: linear-gradient(135deg, #ff4b4b 0%, #ff6b6b 100%);
+  border: 2px solid #ff2b2b;
+}
+
+#svg-main .duolingo-streak-card[data-intensity="godlike"] {
+  background: linear-gradient(135deg, #ce82ff 0%, #e5b3ff 100%);
+  border: 2px solid #b866ff;
+}
+
+#svg-main .duolingo-xp-card {
+  position: relative;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  overflow: hidden;
+  min-height: 80px;
+  background: linear-gradient(135deg, #58cc02 0%, #89e219 100%);
+  border: 2px solid #4bb800;
+}
+
+#svg-main .duolingo-icon-container {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+}
+
+#svg-main .duolingo-text-snow {
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+/* Shared CSS - Tailwind utility classes used by all plugins */
+/* ⚠️ AUTO-GENERATED - DO NOT EDIT MANUALLY ⚠️ */
+/* Run: pnpm generate:tailwind-css */
+/* Generated using Tailwind CSS CLI - supports all Tailwind features including arbitrary values */
+/* These classes are embedded in the SVG so it works standalone */
+
+#svg-main /* Tailwind CSS Input File */
+
+/* This file is used as input for Tailwind CLI to generate utility classes */
+
+/* We only need utilities, not base or components */
+
+.pointer-events-none {
+  pointer-events: none
+}
+
+#svg-main .visible {
+  visibility: visible
+}
+
+#svg-main .static {
+  position: static
+}
+
+#svg-main .fixed {
+  position: fixed
+}
+
+#svg-main .absolute {
+  position: absolute
+}
+
+#svg-main .relative {
+  position: relative
+}
+
+#svg-main .inset-0 {
+  inset: 0px
+}
+
+#svg-main .inset-x-0 {
+  left: 0px;
+  right: 0px
+}
+
+#svg-main .inset-y-0 {
+  top: 0px;
+  bottom: 0px
+}
+
+#svg-main .-bottom-10 {
+  bottom: -2.5rem
+}
+
+#svg-main .-bottom-14 {
+  bottom: -3.5rem
+}
+
+#svg-main .-bottom-px {
+  bottom: -1px
+}
+
+#svg-main .-left-8 {
+  left: -2rem
+}
+
+#svg-main .-left-px {
+  left: -1px
+}
+
+#svg-main .-right-14 {
+  right: -3.5rem
+}
+
+#svg-main .-right-7 {
+  right: -1.75rem
+}
+
+#svg-main .-right-8 {
+  right: -2rem
+}
+
+#svg-main .-right-px {
+  right: -1px
+}
+
+#svg-main .-top-10 {
+  top: -2.5rem
+}
+
+#svg-main .-top-12 {
+  top: -3rem
+}
+
+#svg-main .-top-9 {
+  top: -2.25rem
+}
+
+#svg-main .-top-px {
+  top: -1px
+}
+
+#svg-main .bottom-\[22\%\] {
+  bottom: 22%
+}
+
+#svg-main .left-0 {
+  left: 0px
+}
+
+#svg-main .left-2 {
+  left: 0.5rem
+}
+
+#svg-main .right-0 {
+  right: 0px
+}
+
+#svg-main .top-0 {
+  top: 0px
+}
+
+#svg-main .top-\[-4px\] {
+  top: -4px
+}
+
+#svg-main .top-\[-6px\] {
+  top: -6px
+}
+
+#svg-main .top-\[22\%\] {
+  top: 22%
+}
+
+#svg-main .isolate {
+  isolation: isolate
+}
+
+#svg-main .z-10 {
+  z-index: 10
+}
+
+#svg-main .col-span-2 {
+  grid-column: span 2 / span 2
+}
+
+#svg-main .row-span-2 {
+  grid-row: span 2 / span 2
+}
+
+#svg-main .m-0 {
+  margin: 0px
+}
+
+#svg-main .mx-1 {
+  margin-left: 0.25rem;
+  margin-right: 0.25rem
+}
+
+#svg-main .mx-\[3px\] {
+  margin-left: 3px;
+  margin-right: 3px
+}
+
+#svg-main .mx-auto {
+  margin-left: auto;
+  margin-right: auto
+}
+
+#svg-main .my-1 {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem
+}
+
+#svg-main .my-1\.5 {
+  margin-top: 0.375rem;
+  margin-bottom: 0.375rem
+}
+
+#svg-main .mb-0 {
+  margin-bottom: 0px
+}
+
+#svg-main .mb-0\.5 {
+  margin-bottom: 0.125rem
+}
+
+#svg-main .mb-1 {
+  margin-bottom: 0.25rem
+}
+
+#svg-main .mb-2 {
+  margin-bottom: 0.5rem
+}
+
+#svg-main .mb-3 {
+  margin-bottom: 0.75rem
+}
+
+#svg-main .mb-4 {
+  margin-bottom: 1rem
+}
+
+#svg-main .ml-1 {
+  margin-left: 0.25rem
+}
+
+#svg-main .ml-1\.5 {
+  margin-left: 0.375rem
+}
+
+#svg-main .ml-2 {
+  margin-left: 0.5rem
+}
+
+#svg-main .ml-auto {
+  margin-left: auto
+}
+
+#svg-main .mr-1 {
+  margin-right: 0.25rem
+}
+
+#svg-main .mr-2 {
+  margin-right: 0.5rem
+}
+
+#svg-main .mt-0 {
+  margin-top: 0px
+}
+
+#svg-main .mt-0\.5 {
+  margin-top: 0.125rem
+}
+
+#svg-main .mt-1 {
+  margin-top: 0.25rem
+}
+
+#svg-main .mt-1\.5 {
+  margin-top: 0.375rem
+}
+
+#svg-main .mt-2 {
+  margin-top: 0.5rem
+}
+
+#svg-main .mt-2\.5 {
+  margin-top: 0.625rem
+}
+
+#svg-main .mt-3 {
+  margin-top: 0.75rem
+}
+
+#svg-main .mt-3\.5 {
+  margin-top: 0.875rem
+}
+
+#svg-main .mt-4 {
+  margin-top: 1rem
+}
+
+#svg-main .mt-5 {
+  margin-top: 1.25rem
+}
+
+#svg-main .mt-\[0\.25rem\] {
+  margin-top: 0.25rem
+}
+
+#svg-main .mt-\[0\.5rem\] {
+  margin-top: 0.5rem
+}
+
+#svg-main .line-clamp-1 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1
+}
+
+#svg-main .line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2
+}
+
+#svg-main .block {
+  display: block
+}
+
+#svg-main .inline-block {
+  display: inline-block
+}
+
+#svg-main .inline {
+  display: inline
+}
+
+#svg-main .flex {
+  display: flex
+}
+
+#svg-main .inline-flex {
+  display: inline-flex
+}
+
+#svg-main .table {
+  display: table
+}
+
+#svg-main .grid {
+  display: grid
+}
+
+#svg-main .inline-grid {
+  display: inline-grid
+}
+
+#svg-main .hidden {
+  display: none
+}
+
+#svg-main .aspect-video {
+  aspect-ratio: 16 / 9
+}
+
+#svg-main .h-1 {
+  height: 0.25rem
+}
+
+#svg-main .h-1\.5 {
+  height: 0.375rem
+}
+
+#svg-main .h-10 {
+  height: 2.5rem
+}
+
+#svg-main .h-11 {
+  height: 2.75rem
+}
+
+#svg-main .h-12 {
+  height: 3rem
+}
+
+#svg-main .h-14 {
+  height: 3.5rem
+}
+
+#svg-main .h-16 {
+  height: 4rem
+}
+
+#svg-main .h-2 {
+  height: 0.5rem
+}
+
+#svg-main .h-2\.5 {
+  height: 0.625rem
+}
+
+#svg-main .h-20 {
+  height: 5rem
+}
+
+#svg-main .h-28 {
+  height: 7rem
+}
+
+#svg-main .h-3 {
+  height: 0.75rem
+}
+
+#svg-main .h-3\.5 {
+  height: 0.875rem
+}
+
+#svg-main .h-32 {
+  height: 8rem
+}
+
+#svg-main .h-36 {
+  height: 9rem
+}
+
+#svg-main .h-4 {
+  height: 1rem
+}
+
+#svg-main .h-48 {
+  height: 12rem
+}
+
+#svg-main .h-5 {
+  height: 1.25rem
+}
+
+#svg-main .h-6 {
+  height: 1.5rem
+}
+
+#svg-main .h-7 {
+  height: 1.75rem
+}
+
+#svg-main .h-8 {
+  height: 2rem
+}
+
+#svg-main .h-9 {
+  height: 2.25rem
+}
+
+#svg-main .h-\[120px\] {
+  height: 120px
+}
+
+#svg-main .h-\[15px\] {
+  height: 15px
+}
+
+#svg-main .h-\[18px\] {
+  height: 18px
+}
+
+#svg-main .h-\[36px\] {
+  height: 36px
+}
+
+#svg-main .h-\[3px\] {
+  height: 3px
+}
+
+#svg-main .h-\[40px\] {
+  height: 40px
+}
+
+#svg-main .h-\[44px\] {
+  height: 44px
+}
+
+#svg-main .h-\[50px\] {
+  height: 50px
+}
+
+#svg-main .h-\[60px\] {
+  height: 60px
+}
+
+#svg-main .h-\[75px\] {
+  height: 75px
+}
+
+#svg-main .h-\[84px\] {
+  height: 84px
+}
+
+#svg-main .h-full {
+  height: 100%
+}
+
+#svg-main .h-px {
+  height: 1px
+}
+
+#svg-main .max-h-\[50px\] {
+  max-height: 50px
+}
+
+#svg-main .min-h-\[50px\] {
+  min-height: 50px
+}
+
+#svg-main .w-1 {
+  width: 0.25rem
+}
+
+#svg-main .w-10 {
+  width: 2.5rem
+}
+
+#svg-main .w-11 {
+  width: 2.75rem
+}
+
+#svg-main .w-12 {
+  width: 3rem
+}
+
+#svg-main .w-14 {
+  width: 3.5rem
+}
+
+#svg-main .w-16 {
+  width: 4rem
+}
+
+#svg-main .w-2 {
+  width: 0.5rem
+}
+
+#svg-main .w-20 {
+  width: 5rem
+}
+
+#svg-main .w-28 {
+  width: 7rem
+}
+
+#svg-main .w-3 {
+  width: 0.75rem
+}
+
+#svg-main .w-3\.5 {
+  width: 0.875rem
+}
+
+#svg-main .w-32 {
+  width: 8rem
+}
+
+#svg-main .w-36 {
+  width: 9rem
+}
+
+#svg-main .w-4 {
+  width: 1rem
+}
+
+#svg-main .w-48 {
+  width: 12rem
+}
+
+#svg-main .w-5 {
+  width: 1.25rem
+}
+
+#svg-main .w-6 {
+  width: 1.5rem
+}
+
+#svg-main .w-7 {
+  width: 1.75rem
+}
+
+#svg-main .w-8 {
+  width: 2rem
+}
+
+#svg-main .w-9 {
+  width: 2.25rem
+}
+
+#svg-main .w-\[0\.60rem\] {
+  width: 0.60rem
+}
+
+#svg-main .w-\[132px\] {
+  width: 132px
+}
+
+#svg-main .w-\[150px\] {
+  width: 150px
+}
+
+#svg-main .w-\[3px\] {
+  width: 3px
+}
+
+#svg-main .w-auto {
+  width: auto
+}
+
+#svg-main .w-fit {
+  width: -moz-fit-content;
+  width: fit-content
+}
+
+#svg-main .w-full {
+  width: 100%
+}
+
+#svg-main .w-px {
+  width: 1px
+}
+
+#svg-main .min-w-0 {
+  min-width: 0px
+}
+
+#svg-main .min-w-2 {
+  min-width: 0.5rem
+}
+
+#svg-main .max-w-\[300px\] {
+  max-width: 300px
+}
+
+#svg-main .max-w-\[310px\] {
+  max-width: 310px
+}
+
+#svg-main .max-w-\[320px\] {
+  max-width: 320px
+}
+
+#svg-main .max-w-\[55\%\] {
+  max-width: 55%
+}
+
+#svg-main .max-w-full {
+  max-width: 100%
+}
+
+#svg-main .max-w-md {
+  max-width: 28rem
+}
+
+#svg-main .flex-1 {
+  flex: 1 1 0%
+}
+
+#svg-main .flex-shrink {
+  flex-shrink: 1
+}
+
+#svg-main .flex-shrink-0 {
+  flex-shrink: 0
+}
+
+#svg-main .shrink {
+  flex-shrink: 1
+}
+
+#svg-main .shrink-0 {
+  flex-shrink: 0
+}
+
+#svg-main .flex-grow {
+  flex-grow: 1
+}
+
+#svg-main .grow {
+  flex-grow: 1
+}
+
+#svg-main .scale-110 {
+  --tw-scale-x: 1.1;
+  --tw-scale-y: 1.1;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+#svg-main .transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+#svg-main .cursor-pointer {
+  cursor: pointer
+}
+
+#svg-main .select-none {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none
+}
+
+#svg-main .resize {
+  resize: both
+}
+
+#svg-main .list-none {
+  list-style-type: none
+}
+
+#svg-main .grid-flow-col {
+  grid-auto-flow: column
+}
+
+#svg-main .grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr))
+}
+
+#svg-main .grid-cols-10 {
+  grid-template-columns: repeat(10, minmax(0, 1fr))
+}
+
+#svg-main .grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+#svg-main .grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+#svg-main .grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr))
+}
+
+#svg-main .grid-cols-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr))
+}
+
+#svg-main .grid-cols-8 {
+  grid-template-columns: repeat(8, minmax(0, 1fr))
+}
+
+#svg-main .grid-cols-\[30px_1fr\] {
+  grid-template-columns: 30px 1fr
+}
+
+#svg-main .grid-cols-\[30px_min-content_1fr\] {
+  grid-template-columns: 30px min-content 1fr
+}
+
+#svg-main .grid-cols-\[auto_min-content\] {
+  grid-template-columns: auto min-content
+}
+
+#svg-main .grid-rows-2 {
+  grid-template-rows: repeat(2, minmax(0, 1fr))
+}
+
+#svg-main .grid-rows-7 {
+  grid-template-rows: repeat(7, minmax(0, 1fr))
+}
+
+#svg-main .flex-row {
+  flex-direction: row
+}
+
+#svg-main .flex-col {
+  flex-direction: column
+}
+
+#svg-main .flex-wrap {
+  flex-wrap: wrap
+}
+
+#svg-main .flex-nowrap {
+  flex-wrap: nowrap
+}
+
+#svg-main .items-start {
+  align-items: flex-start
+}
+
+#svg-main .items-end {
+  align-items: flex-end
+}
+
+#svg-main .items-center {
+  align-items: center
+}
+
+#svg-main .items-baseline {
+  align-items: baseline
+}
+
+#svg-main .items-stretch {
+  align-items: stretch
+}
+
+#svg-main .justify-start {
+  justify-content: flex-start
+}
+
+#svg-main .justify-end {
+  justify-content: flex-end
+}
+
+#svg-main .justify-center {
+  justify-content: center
+}
+
+#svg-main .justify-between {
+  justify-content: space-between
+}
+
+#svg-main .justify-evenly {
+  justify-content: space-evenly
+}
+
+#svg-main .gap-0 {
+  gap: 0px
+}
+
+#svg-main .gap-0\.5 {
+  gap: 0.125rem
+}
+
+#svg-main .gap-1 {
+  gap: 0.25rem
+}
+
+#svg-main .gap-1\.5 {
+  gap: 0.375rem
+}
+
+#svg-main .gap-2 {
+  gap: 0.5rem
+}
+
+#svg-main .gap-2\.5 {
+  gap: 0.625rem
+}
+
+#svg-main .gap-3 {
+  gap: 0.75rem
+}
+
+#svg-main .gap-3\.5 {
+  gap: 0.875rem
+}
+
+#svg-main .gap-4 {
+  gap: 1rem
+}
+
+#svg-main .gap-6 {
+  gap: 1.5rem
+}
+
+#svg-main .gap-\[3px\] {
+  gap: 3px
+}
+
+#svg-main .gap-\[7px\] {
+  gap: 7px
+}
+
+#svg-main .gap-\[9px\] {
+  gap: 9px
+}
+
+#svg-main .gap-x-1 {
+  -moz-column-gap: 0.25rem;
+       column-gap: 0.25rem
+}
+
+#svg-main .gap-x-2 {
+  -moz-column-gap: 0.5rem;
+       column-gap: 0.5rem
+}
+
+#svg-main .gap-x-3 {
+  -moz-column-gap: 0.75rem;
+       column-gap: 0.75rem
+}
+
+#svg-main .gap-x-4 {
+  -moz-column-gap: 1rem;
+       column-gap: 1rem
+}
+
+#svg-main .gap-x-6 {
+  -moz-column-gap: 1.5rem;
+       column-gap: 1.5rem
+}
+
+#svg-main .gap-y-1 {
+  row-gap: 0.25rem
+}
+
+#svg-main .gap-y-1\.5 {
+  row-gap: 0.375rem
+}
+
+#svg-main .gap-y-2 {
+  row-gap: 0.5rem
+}
+
+#svg-main .space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse))
+}
+
+#svg-main .space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse))
+}
+
+#svg-main .self-start {
+  align-self: flex-start
+}
+
+#svg-main .self-end {
+  align-self: flex-end
+}
+
+#svg-main .self-center {
+  align-self: center
+}
+
+#svg-main .self-stretch {
+  align-self: stretch
+}
+
+#svg-main .overflow-hidden {
+  overflow: hidden
+}
+
+#svg-main .overflow-x-auto {
+  overflow-x: auto
+}
+
+#svg-main .overflow-y-hidden {
+  overflow-y: hidden
+}
+
+#svg-main .truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+#svg-main .overflow-ellipsis {
+  text-overflow: ellipsis
+}
+
+#svg-main .whitespace-nowrap {
+  white-space: nowrap
+}
+
+#svg-main .whitespace-pre-line {
+  white-space: pre-line
+}
+
+#svg-main .whitespace-pre-wrap {
+  white-space: pre-wrap
+}
+
+#svg-main .text-wrap {
+  text-wrap: wrap
+}
+
+#svg-main .text-nowrap {
+  text-wrap: nowrap
+}
+
+#svg-main .break-words {
+  overflow-wrap: break-word
+}
+
+#svg-main .rounded {
+  border-radius: 0.25rem
+}
+
+#svg-main .rounded-2xl {
+  border-radius: 1rem
+}
+
+#svg-main .rounded-\[10px\] {
+  border-radius: 10px
+}
+
+#svg-main .rounded-full {
+  border-radius: 9999px
+}
+
+#svg-main .rounded-lg {
+  border-radius: 0.5rem
+}
+
+#svg-main .rounded-md {
+  border-radius: 0.375rem
+}
+
+#svg-main .rounded-sm {
+  border-radius: 0.125rem
+}
+
+#svg-main .rounded-xl {
+  border-radius: 0.75rem
+}
+
+#svg-main .rounded-r-lg {
+  border-top-right-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem
+}
+
+#svg-main .rounded-t-\[5px\] {
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px
+}
+
+#svg-main .rounded-t-md {
+  border-top-left-radius: 0.375rem;
+  border-top-right-radius: 0.375rem
+}
+
+#svg-main .border {
+  border-width: 1px
+}
+
+#svg-main .border-0 {
+  border-width: 0px
+}
+
+#svg-main .border-2 {
+  border-width: 2px
+}
+
+#svg-main .border-b {
+  border-bottom-width: 1px
+}
+
+#svg-main .border-l {
+  border-left-width: 1px
+}
+
+#svg-main .border-t {
+  border-top-width: 1px
+}
+
+#svg-main .border-solid {
+  border-style: solid
+}
+
+#svg-main .border-blue-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(191 219 254 / var(--tw-border-opacity, 1))
+}
+
+#svg-main .border-gray-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(229 231 235 / var(--tw-border-opacity, 1))
+}
+
+#svg-main .border-orange-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(254 215 170 / var(--tw-border-opacity, 1))
+}
+
+#svg-main .border-red-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(254 202 202 / var(--tw-border-opacity, 1))
+}
+
+#svg-main .border-red-500 {
+  --tw-border-opacity: 1;
+  border-color: rgb(239 68 68 / var(--tw-border-opacity, 1))
+}
+
+#svg-main .border-white {
+  --tw-border-opacity: 1;
+  border-color: rgb(255 255 255 / var(--tw-border-opacity, 1))
+}
+
+#svg-main .border-yellow-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(254 240 138 / var(--tw-border-opacity, 1))
+}
+
+#svg-main .bg-black {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1))
+}
+
+#svg-main .bg-blue-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(239 246 255 / var(--tw-bg-opacity, 1))
+}
+
+#svg-main .bg-current {
+  background-color: currentColor
+}
+
+#svg-main .bg-gray-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(249 250 251 / var(--tw-bg-opacity, 1))
+}
+
+#svg-main .bg-gray-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(107 114 128 / var(--tw-bg-opacity, 1))
+}
+
+#svg-main .bg-green-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(240 253 244 / var(--tw-bg-opacity, 1))
+}
+
+#svg-main .bg-green-950 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(5 46 22 / var(--tw-bg-opacity, 1))
+}
+
+#svg-main .bg-orange-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 247 237 / var(--tw-bg-opacity, 1))
+}
+
+#svg-main .bg-red-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 242 242 / var(--tw-bg-opacity, 1))
+}
+
+#svg-main .bg-red-950 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(69 10 10 / var(--tw-bg-opacity, 1))
+}
+
+#svg-main .bg-yellow-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 252 232 / var(--tw-bg-opacity, 1))
+}
+
+#svg-main .fill-current {
+  fill: currentColor
+}
+
+#svg-main .fill-yellow-500 {
+  fill: #eab308
+}
+
+#svg-main .object-contain {
+  -o-object-fit: contain;
+     object-fit: contain
+}
+
+#svg-main .object-cover {
+  -o-object-fit: cover;
+     object-fit: cover
+}
+
+#svg-main .p-0 {
+  padding: 0px
+}
+
+#svg-main .p-1 {
+  padding: 0.25rem
+}
+
+#svg-main .p-1\.5 {
+  padding: 0.375rem
+}
+
+#svg-main .p-2 {
+  padding: 0.5rem
+}
+
+#svg-main .p-3 {
+  padding: 0.75rem
+}
+
+#svg-main .p-4 {
+  padding: 1rem
+}
+
+#svg-main .p-5 {
+  padding: 1.25rem
+}
+
+#svg-main .p-6 {
+  padding: 1.5rem
+}
+
+#svg-main .px-0 {
+  padding-left: 0px;
+  padding-right: 0px
+}
+
+#svg-main .px-0\.5 {
+  padding-left: 0.125rem;
+  padding-right: 0.125rem
+}
+
+#svg-main .px-1 {
+  padding-left: 0.25rem;
+  padding-right: 0.25rem
+}
+
+#svg-main .px-1\.5 {
+  padding-left: 0.375rem;
+  padding-right: 0.375rem
+}
+
+#svg-main .px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem
+}
+
+#svg-main .px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem
+}
+
+#svg-main .px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem
+}
+
+#svg-main .px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem
+}
+
+#svg-main .px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem
+}
+
+#svg-main .px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem
+}
+
+#svg-main .px-\[18px\] {
+  padding-left: 18px;
+  padding-right: 18px
+}
+
+#svg-main .py-0 {
+  padding-top: 0px;
+  padding-bottom: 0px
+}
+
+#svg-main .py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem
+}
+
+#svg-main .py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem
+}
+
+#svg-main .py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem
+}
+
+#svg-main .py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem
+}
+
+#svg-main .py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem
+}
+
+#svg-main .py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem
+}
+
+#svg-main .py-3\.5 {
+  padding-top: 0.875rem;
+  padding-bottom: 0.875rem
+}
+
+#svg-main .py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem
+}
+
+#svg-main .py-5 {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem
+}
+
+#svg-main .py-6 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem
+}
+
+#svg-main .pb-0 {
+  padding-bottom: 0px
+}
+
+#svg-main .pb-0\.5 {
+  padding-bottom: 0.125rem
+}
+
+#svg-main .pb-1 {
+  padding-bottom: 0.25rem
+}
+
+#svg-main .pb-2 {
+  padding-bottom: 0.5rem
+}
+
+#svg-main .pb-2\.5 {
+  padding-bottom: 0.625rem
+}
+
+#svg-main .pb-3 {
+  padding-bottom: 0.75rem
+}
+
+#svg-main .pb-4 {
+  padding-bottom: 1rem
+}
+
+#svg-main .pl-1 {
+  padding-left: 0.25rem
+}
+
+#svg-main .pl-2 {
+  padding-left: 0.5rem
+}
+
+#svg-main .pl-3 {
+  padding-left: 0.75rem
+}
+
+#svg-main .pl-\[18px\] {
+  padding-left: 18px
+}
+
+#svg-main .pr-1 {
+  padding-right: 0.25rem
+}
+
+#svg-main .pr-2 {
+  padding-right: 0.5rem
+}
+
+#svg-main .pt-1 {
+  padding-top: 0.25rem
+}
+
+#svg-main .pt-1\.5 {
+  padding-top: 0.375rem
+}
+
+#svg-main .pt-2 {
+  padding-top: 0.5rem
+}
+
+#svg-main .pt-3 {
+  padding-top: 0.75rem
+}
+
+#svg-main .pt-4 {
+  padding-top: 1rem
+}
+
+#svg-main .text-center {
+  text-align: center
+}
+
+#svg-main .text-right {
+  text-align: right
+}
+
+#svg-main .text-end {
+  text-align: end
+}
+
+#svg-main .font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace
+}
+
+#svg-main .text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem
+}
+
+#svg-main .text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem
+}
+
+#svg-main .text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem
+}
+
+#svg-main .text-\[0\.75rem\] {
+  font-size: 0.75rem
+}
+
+#svg-main .text-\[10px\] {
+  font-size: 10px
+}
+
+#svg-main .text-\[11px\] {
+  font-size: 11px
+}
+
+#svg-main .text-\[12\.5px\] {
+  font-size: 12.5px
+}
+
+#svg-main .text-\[12px\] {
+  font-size: 12px
+}
+
+#svg-main .text-\[13px\] {
+  font-size: 13px
+}
+
+#svg-main .text-\[150px\] {
+  font-size: 150px
+}
+
+#svg-main .text-\[15px\] {
+  font-size: 15px
+}
+
+#svg-main .text-\[19px\] {
+  font-size: 19px
+}
+
+#svg-main .text-\[21px\] {
+  font-size: 21px
+}
+
+#svg-main .text-\[22px\] {
+  font-size: 22px
+}
+
+#svg-main .text-\[26px\] {
+  font-size: 26px
+}
+
+#svg-main .text-\[27px\] {
+  font-size: 27px
+}
+
+#svg-main .text-\[28px\] {
+  font-size: 28px
+}
+
+#svg-main .text-\[32px\] {
+  font-size: 32px
+}
+
+#svg-main .text-\[8px\] {
+  font-size: 8px
+}
+
+#svg-main .text-\[9px\] {
+  font-size: 9px
+}
+
+#svg-main .text-base {
+  font-size: 1rem;
+  line-height: 1.5rem
+}
+
+#svg-main .text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem
+}
+
+#svg-main .text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem
+}
+
+#svg-main .text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem
+}
+
+#svg-main .text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem
+}
+
+#svg-main .font-black {
+  font-weight: 900
+}
+
+#svg-main .font-bold {
+  font-weight: 700
+}
+
+#svg-main .font-extrabold {
+  font-weight: 800
+}
+
+#svg-main .font-medium {
+  font-weight: 500
+}
+
+#svg-main .font-normal {
+  font-weight: 400
+}
+
+#svg-main .font-semibold {
+  font-weight: 600
+}
+
+#svg-main .uppercase {
+  text-transform: uppercase
+}
+
+#svg-main .lowercase {
+  text-transform: lowercase
+}
+
+#svg-main .capitalize {
+  text-transform: capitalize
+}
+
+#svg-main .italic {
+  font-style: italic
+}
+
+#svg-main .tabular-nums {
+  --tw-numeric-spacing: tabular-nums;
+  font-variant-numeric: var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)
+}
+
+#svg-main .leading-4 {
+  line-height: 1rem
+}
+
+#svg-main .leading-5 {
+  line-height: 1.25rem
+}
+
+#svg-main .leading-\[1\.05\] {
+  line-height: 1.05
+}
+
+#svg-main .leading-\[1\.55\] {
+  line-height: 1.55
+}
+
+#svg-main .leading-\[1\.5\] {
+  line-height: 1.5
+}
+
+#svg-main .leading-\[1\.9\] {
+  line-height: 1.9
+}
+
+#svg-main .leading-\[14px\] {
+  line-height: 14px
+}
+
+#svg-main .leading-\[18px\] {
+  line-height: 18px
+}
+
+#svg-main .leading-\[22px\] {
+  line-height: 22px
+}
+
+#svg-main .leading-none {
+  line-height: 1
+}
+
+#svg-main .leading-normal {
+  line-height: 1.5
+}
+
+#svg-main .leading-relaxed {
+  line-height: 1.625
+}
+
+#svg-main .leading-snug {
+  line-height: 1.375
+}
+
+#svg-main .leading-tight {
+  line-height: 1.25
+}
+
+#svg-main .tracking-\[-0\.01em\] {
+  letter-spacing: -0.01em
+}
+
+#svg-main .tracking-\[-0\.02em\] {
+  letter-spacing: -0.02em
+}
+
+#svg-main .tracking-\[-0\.035em\] {
+  letter-spacing: -0.035em
+}
+
+#svg-main .tracking-\[-0\.03em\] {
+  letter-spacing: -0.03em
+}
+
+#svg-main .tracking-\[-0\.05em\] {
+  letter-spacing: -0.05em
+}
+
+#svg-main .tracking-\[0\.06em\] {
+  letter-spacing: 0.06em
+}
+
+#svg-main .tracking-\[0\.14em\] {
+  letter-spacing: 0.14em
+}
+
+#svg-main .tracking-\[0\.1em\] {
+  letter-spacing: 0.1em
+}
+
+#svg-main .tracking-tight {
+  letter-spacing: -0.025em
+}
+
+#svg-main .tracking-tighter {
+  letter-spacing: -0.05em
+}
+
+#svg-main .tracking-wide {
+  letter-spacing: 0.025em
+}
+
+#svg-main .tracking-wider {
+  letter-spacing: 0.05em
+}
+
+#svg-main .text-blue-500 {
+  --tw-text-opacity: 1;
+  color: rgb(59 130 246 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-blue-600 {
+  --tw-text-opacity: 1;
+  color: rgb(37 99 235 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-blue-700 {
+  --tw-text-opacity: 1;
+  color: rgb(29 78 216 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-gray-300 {
+  --tw-text-opacity: 1;
+  color: rgb(209 213 219 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-gray-600 {
+  --tw-text-opacity: 1;
+  color: rgb(75 85 99 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-gray-700 {
+  --tw-text-opacity: 1;
+  color: rgb(55 65 81 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-gray-800 {
+  --tw-text-opacity: 1;
+  color: rgb(31 41 55 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-green-400 {
+  --tw-text-opacity: 1;
+  color: rgb(74 222 128 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-green-500 {
+  --tw-text-opacity: 1;
+  color: rgb(34 197 94 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-green-600 {
+  --tw-text-opacity: 1;
+  color: rgb(22 163 74 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-orange-500 {
+  --tw-text-opacity: 1;
+  color: rgb(249 115 22 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-orange-600 {
+  --tw-text-opacity: 1;
+  color: rgb(234 88 12 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-orange-700 {
+  --tw-text-opacity: 1;
+  color: rgb(194 65 12 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-orange-800 {
+  --tw-text-opacity: 1;
+  color: rgb(154 52 18 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-red-200 {
+  --tw-text-opacity: 1;
+  color: rgb(254 202 202 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-red-300 {
+  --tw-text-opacity: 1;
+  color: rgb(252 165 165 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-red-400 {
+  --tw-text-opacity: 1;
+  color: rgb(248 113 113 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-red-600 {
+  --tw-text-opacity: 1;
+  color: rgb(220 38 38 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-red-700 {
+  --tw-text-opacity: 1;
+  color: rgb(185 28 28 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-red-800 {
+  --tw-text-opacity: 1;
+  color: rgb(153 27 27 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-white\/50 {
+  color: rgb(255 255 255 / 0.5)
+}
+
+#svg-main .text-yellow-500 {
+  --tw-text-opacity: 1;
+  color: rgb(234 179 8 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-yellow-600 {
+  --tw-text-opacity: 1;
+  color: rgb(202 138 4 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-yellow-700 {
+  --tw-text-opacity: 1;
+  color: rgb(161 98 7 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .text-yellow-800 {
+  --tw-text-opacity: 1;
+  color: rgb(133 77 14 / var(--tw-text-opacity, 1))
+}
+
+#svg-main .underline {
+  text-decoration-line: underline
+}
+
+#svg-main .no-underline {
+  text-decoration-line: none
+}
+
+#svg-main .antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale
+}
+
+#svg-main .opacity-50 {
+  opacity: 0.5
+}
+
+#svg-main .opacity-70 {
+  opacity: 0.7
+}
+
+#svg-main .opacity-75 {
+  opacity: 0.75
+}
+
+#svg-main .opacity-80 {
+  opacity: 0.8
+}
+
+#svg-main .opacity-90 {
+  opacity: 0.9
+}
+
+#svg-main .opacity-95 {
+  opacity: 0.95
+}
+
+#svg-main .shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+
+#svg-main .shadow-md {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+
+#svg-main .shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+
+#svg-main .shadow-xl {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+
+#svg-main .outline {
+  outline-style: solid
+}
+
+#svg-main .ring {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)
+}
+
+#svg-main .blur {
+  --tw-blur: blur(8px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+
+#svg-main .blur-2xl {
+  --tw-blur: blur(40px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+
+#svg-main .blur-sm {
+  --tw-blur: blur(4px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+
+#svg-main .drop-shadow {
+  --tw-drop-shadow: drop-shadow(0 1px 2px rgb(0 0 0 / 0.1)) drop-shadow(0 1px 1px rgb(0 0 0 / 0.06));
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+
+#svg-main .drop-shadow-lg {
+  --tw-drop-shadow: drop-shadow(0 10px 8px rgb(0 0 0 / 0.04)) drop-shadow(0 4px 3px rgb(0 0 0 / 0.1));
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+
+#svg-main .drop-shadow-sm {
+  --tw-drop-shadow: drop-shadow(0 1px 1px rgb(0 0 0 / 0.05));
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+
+#svg-main .grayscale {
+  --tw-grayscale: grayscale(100%);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+
+#svg-main .filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+
+#svg-main .backdrop-filter {
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)
+}
+
+#svg-main .transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+
+#svg-main .transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+
+#svg-main .transition-opacity {
+  transition-property: opacity;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+
+#svg-main .transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+
+#svg-main .duration-300 {
+  transition-duration: 300ms
+}
+
+#svg-main .hover\:underline:hover {
+  text-decoration-line: underline
+}
+
+#svg-main .hover\:opacity-80:hover {
+  opacity: 0.8
+}
+
+#svg-main .group:hover .group-hover\:scale-110 {
+  --tw-scale-x: 1.1;
+  --tw-scale-y: 1.1;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+
+#svg-main .group:hover .group-hover\:shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+
+#svg-main.half .half\:line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2
+}
+
+#svg-main.half .half\:hidden {
+  display: none
+}
+
+#svg-main.half .half\:h-\[56px\] {
+  height: 56px
+}
+
+#svg-main.half .half\:grid-cols-10 {
+  grid-template-columns: repeat(10, minmax(0, 1fr))
+}
+
+#svg-main.half .half\:grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+#svg-main.half .half\:grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+#svg-main.half .half\:grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr))
+}
+
+#svg-main.half .half\:grid-cols-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr))
+}
+
+#svg-main.half .half\:grid-cols-\[minmax\(0\2c 1fr\)_72px_124px\] {
+  grid-template-columns: minmax(0,1fr) 72px 124px
+}
+
+#svg-main.half .half\:grid-cols-\[minmax\(0\2c 1fr\)_72px_84px\] {
+  grid-template-columns: minmax(0,1fr) 72px 84px
+}
+
+#svg-main.half .half\:flex-col {
+  flex-direction: column
+}
+
+#svg-main.half .half\:gap-1\.5 {
+  gap: 0.375rem
+}
+
+#svg-main.half .half\:gap-2\.5 {
+  gap: 0.625rem
+}
+
+#svg-main.half .half\:gap-4 {
+  gap: 1rem
+}
+
+#svg-main.half .half\:py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem
+}
+
+#svg-main.half .half\:text-\[10px\] {
+  font-size: 10px
+}
+
+#svg-main.half .half\:text-\[11px\] {
+  font-size: 11px
+}
+
+#svg-main.half .half\:text-\[13px\] {
+  font-size: 13px
+}
+
+#svg-main.half .half\:text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem
+}
+
+#svg-main.half .half\:text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem
+}
+
+#svg-main.half .half\:text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem
+}
+
+@media (prefers-color-scheme: dark) {#svg-main .dark\:text-green-400 {
+    --tw-text-opacity: 1;
+    color: rgb(74 222 128 / var(--tw-text-opacity, 1))
+  }
+
+  .dark\:text-red-400 {
+    --tw-text-opacity: 1;
+    color: rgb(248 113 113 / var(--tw-text-opacity, 1))
+  }
+}
+</style><style>@supports (margin-trim: block) and (-webkit-nbsp-mode: space) {
+  @property --shown-width { syntax: "\3c length\3e"; inherits: true; initial-value: 830px; }
+  @media (min-aspect-ratio: 80510/35000) and (max-aspect-ratio: 85490/35000) {
+    #svg-main > foreignObject { --shown-width: 100vw; transform: scale(tan(atan2(830px, var(--shown-width)))); }
+    #svg-main > foreignObject > div {
+      height: 350px;
+      transform: scale(tan(atan2(var(--shown-width), 830px)));
+      transform-origin: 0 0;
+    }
+  }
+}</style><style>@media (prefers-color-scheme: dark) { :where([data-theme-scope="_R_3_"]) { --default-color-default: #9fa9b5 !important; --default-color-muted: #6e7781 !important; --default-color-muted-light: #8c959f !important; --default-color-raw: #9fa9b5 !important; --default-color-surface: #161b22 !important; --default-color-background: #0d1117 !important; --default-surface-text: #dfe5ec !important; --default-surface-muted: #9aa4af !important; --default-surface-muted-light: #8b949e !important; } }</style><div class="default-container" data-style="default" data-theme="default" data-theme-scope="_R_3_" style="font-family:&#x27;Poppins&#x27;, sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;--default-color-surface:#ffffff;--default-color-background:#ffffff;--default-color-default:#717e8a;--default-color-success:#2da44e;--default-color-muted:rgba(112, 125, 137, 0.97);--default-color-muted-light:rgba(112, 125, 137, 0.97);--default-color-raw:#717e8a;--default-color-highlight:#FF7A3D;--default-surface-text:#1f2328;--default-surface-muted:#59636e;--default-surface-muted-light:#656d76"><div><div><div style="width:830px;height:350px;line-height:0"><svg width="830" height="350" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 350">
+  <style>
+    text { font-family: Poppins, sans-serif; font-weight: 700; fill: #fff }
+    .brilho { animation: pisca 2.4s ease-in-out infinite alternate }
+    .nuvem { animation: passa 60s linear infinite }
+    .aviao { animation: voo 26s linear infinite }
+    .faixa { animation: tremula 1.2s ease-in-out infinite alternate }
+    .helice { animation: helice .12s linear infinite alternate }
+    .cadente { animation: cadente 9s ease-in infinite }
+    .carro { animation: anda 16s linear infinite }
+    .volta { animation: volta 21s linear infinite }
+    .treme { animation: treme .45s ease-in-out infinite alternate }
+    .lua { animation: lua 5s ease-in-out infinite alternate }
+    @keyframes pisca { to { opacity: .15 } }
+    @keyframes passa { from { transform: translateX(-330px) } to { transform: translateX(830px) } }
+    @keyframes voo { from { transform: translateX(620px) } to { transform: translateX(-760px) } }
+    @keyframes tremula { from { transform: skewY(-1.6deg) } to { transform: skewY(1.6deg) } }
+    @keyframes helice { to { transform: scaleY(.15) } }
+    @keyframes cadente { 0%, 86% { transform: translate(0, 0); opacity: 0 } 88% { opacity: 1 } 100% { transform: translate(-230px, 96px); opacity: 0 } }
+    @keyframes anda { from { transform: translateX(-140px) } to { transform: translateX(860px) } }
+    @keyframes volta { from { transform: translateX(860px) } to { transform: translateX(-120px) } }
+    @keyframes treme { to { transform: translateY(-2px) } }
+    @keyframes lua { to { opacity: .55 } }
+  </style>
+  <defs>
+    <linearGradient id="ceu" x2="0" y2="1"><stop stop-color="#1d1160"/><stop offset=".42" stop-color="#5a24b0"/><stop offset=".68" stop-color="#c04aa4"/><stop offset=".84" stop-color="#ff9a7d"/></linearGradient>
+    <linearGradient id="sombra"><stop stop-color="#fff" stop-opacity=".22"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#12083a" stop-opacity="0"/><stop offset="1" stop-color="#12083a" stop-opacity=".34"/></linearGradient>
+    <linearGradient id="farol"><stop stop-color="#fff3a8" stop-opacity=".75"/><stop offset="1" stop-color="#fff3a8" stop-opacity="0"/></linearGradient>
+    <clipPath id="card"><rect width="830" height="340" rx="30"/></clipPath>
+    <pattern id="acesas" x="-18" y="9" width="36" height="42" patternUnits="userSpaceOnUse"><g fill="#ffe98a"><rect x="4.75" y="0" width="8.5" height="12" rx="3"/><rect x="22.75" y="21" width="8.5" height="12" rx="3"/></g><g fill="#fff" opacity=".34"><rect x="22.75" y="0" width="8.5" height="12" rx="3"/><rect x="4.75" y="21" width="8.5" height="12" rx="3"/></g></pattern>
+    <path id="teto0" d="M-16 1A16 15 0 0 1 16 1Z"/>
+    <g id="teto1"><rect x="-12" y="-7" width="24" height="9" rx="4"/><rect x="-2" y="-24" width="4" height="20" rx="2"/><circle cy="-25" r="3.500" fill="#ff5d6c"/></g>
+    <path id="teto2" d="M-20 2L-14-10H14L20 2Z"/>
+    <path id="algodao" d="M20 34A15 15 0 0 1 22 4A22 22 0 0 1 62-4A18 18 0 0 1 92 8A13 13 0 0 1 92 34Z" fill="#fff"/>
+    <path id="faisca" d="M0-7Q1-1 7 0Q1 1 0 7Q-1 1-7 0Q-1-1 0-7Z" fill="#fff"/>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="830" height="340" fill="url(#ceu)"/>
+    
+    <circle class="brilho" cx="7" cy="112" r="1" fill="#fff" style="animation-delay:-0s"/>
+    
+    <circle class="brilho" cx="180" cy="159" r="1.6" fill="#fff" style="animation-delay:-0.7s"/>
+    
+    <circle class="brilho" cx="353" cy="128" r="2.2" fill="#fff" style="animation-delay:-1.4s"/>
+    
+    <circle class="brilho" cx="526" cy="175" r="1" fill="#fff" style="animation-delay:-2.1s"/>
+    
+    <circle class="brilho" cx="699" cy="144" r="1.6" fill="#fff" style="animation-delay:-2.8s"/>
+    
+    <circle class="brilho" cx="56" cy="113" r="2.2" fill="#fff" style="animation-delay:-3.5s"/>
+    
+    <circle class="brilho" cx="229" cy="160" r="1" fill="#fff" style="animation-delay:-4.2s"/>
+    
+    <circle class="brilho" cx="402" cy="129" r="1.6" fill="#fff" style="animation-delay:-4.9s"/>
+    
+    <circle class="brilho" cx="575" cy="176" r="2.2" fill="#fff" style="animation-delay:-5.6s"/>
+    
+    <circle class="brilho" cx="748" cy="145" r="1" fill="#fff" style="animation-delay:-6.3s"/>
+    
+    <circle class="brilho" cx="105" cy="114" r="1.6" fill="#fff" style="animation-delay:-7s"/>
+    
+    <circle class="brilho" cx="278" cy="161" r="2.2" fill="#fff" style="animation-delay:-7.7s"/>
+    
+    <circle class="brilho" cx="451" cy="130" r="1" fill="#fff" style="animation-delay:-8.4s"/>
+    
+    <circle class="brilho" cx="624" cy="177" r="1.6" fill="#fff" style="animation-delay:-9.1s"/>
+    
+    <circle class="brilho" cx="797" cy="146" r="2.2" fill="#fff" style="animation-delay:-9.8s"/>
+    
+    <circle class="brilho" cx="154" cy="115" r="1" fill="#fff" style="animation-delay:-10.5s"/>
+    
+    <circle class="brilho" cx="327" cy="162" r="1.6" fill="#fff" style="animation-delay:-11.2s"/>
+    
+    <circle class="brilho" cx="500" cy="131" r="2.2" fill="#fff" style="animation-delay:-11.9s"/>
+    
+    <circle class="brilho" cx="673" cy="178" r="1" fill="#fff" style="animation-delay:-12.6s"/>
+    
+    <circle class="brilho" cx="30" cy="147" r="1.6" fill="#fff" style="animation-delay:-13.3s"/>
+    
+    <circle class="brilho" cx="203" cy="116" r="2.2" fill="#fff" style="animation-delay:-14s"/>
+    
+    <circle class="brilho" cx="376" cy="163" r="1" fill="#fff" style="animation-delay:-14.7s"/>
+    
+    <circle class="brilho" cx="549" cy="132" r="1.6" fill="#fff" style="animation-delay:-15.4s"/>
+    
+    <circle class="brilho" cx="722" cy="179" r="2.2" fill="#fff" style="animation-delay:-16.1s"/>
+    
+    <circle class="brilho" cx="79" cy="148" r="1" fill="#fff" style="animation-delay:-16.8s"/>
+    
+    <circle class="brilho" cx="252" cy="117" r="1.6" fill="#fff" style="animation-delay:-17.5s"/>
+    
+    <circle class="brilho" cx="425" cy="164" r="2.2" fill="#fff" style="animation-delay:-18.2s"/>
+    
+    <circle class="brilho" cx="598" cy="133" r="1" fill="#fff" style="animation-delay:-18.9s"/>
+    
+    <circle class="brilho" cx="771" cy="180" r="1.6" fill="#fff" style="animation-delay:-19.6s"/>
+    
+    <circle class="brilho" cx="128" cy="149" r="2.2" fill="#fff" style="animation-delay:-20.3s"/>
+    
+    <g transform="translate(566 40) scale(1.3)"><use class="brilho" href="#faisca" style="animation-delay:-0s"/></g><g transform="translate(640 96) scale(1)"><use class="brilho" href="#faisca" style="animation-delay:-0.8s"/></g><g transform="translate(690 30) scale(0.8)"><use class="brilho" href="#faisca" style="animation-delay:-1.6s"/></g><g transform="translate(480 92) scale(0.8)"><use class="brilho" href="#faisca" style="animation-delay:-2.4000000000000004s"/></g>
+    <path class="cadente" d="M700 24l46 -19" stroke="#fff" stroke-width="3.500" stroke-linecap="round" opacity="0"/>
+    <g transform="translate(758 62)"><circle class="lua" r="62" fill="#ffeeb0" opacity=".28"/><circle r="40" fill="#ffeeb0"/><g fill="#f3cf7e"><circle cx="-11" cy="-9" r="8"/><circle cx="12" cy="6" r="6"/><circle cx="-6" cy="17" r="4.5"/></g></g>
+    <use class="nuvem" href="#algodao" y="112" opacity=".3" style="animation-delay:-14s"/><use class="nuvem" href="#algodao" y="138" opacity=".22" style="animation-delay:-44s"/>
+
+    <text x="30" y="66" font-size="52">11,502 contributions</text>
+    <text x="32" y="100" font-size="27" style="fill:#e6d2ff">in the last year</text>
+
+    <g fill="#6a2a9c"><rect x="-8" y="156" width="29" height="150" rx="6"/><rect x="25" y="199" width="29" height="150" rx="6"/><rect x="58" y="184" width="29" height="150" rx="6"/><rect x="91" y="169" width="29" height="150" rx="6"/><rect x="124" y="212" width="29" height="150" rx="6"/><rect x="157" y="197" width="29" height="150" rx="6"/><rect x="190" y="182" width="29" height="150" rx="6"/><rect x="223" y="167" width="29" height="150" rx="6"/><rect x="256" y="210" width="29" height="150" rx="6"/><rect x="289" y="195" width="29" height="150" rx="6"/><rect x="322" y="180" width="29" height="150" rx="6"/><rect x="355" y="165" width="29" height="150" rx="6"/><rect x="388" y="208" width="29" height="150" rx="6"/><rect x="421" y="193" width="29" height="150" rx="6"/><rect x="454" y="178" width="29" height="150" rx="6"/><rect x="487" y="163" width="29" height="150" rx="6"/><rect x="520" y="206" width="29" height="150" rx="6"/><rect x="553" y="191" width="29" height="150" rx="6"/><rect x="586" y="176" width="29" height="150" rx="6"/><rect x="619" y="161" width="29" height="150" rx="6"/><rect x="652" y="204" width="29" height="150" rx="6"/><rect x="685" y="189" width="29" height="150" rx="6"/><rect x="718" y="174" width="29" height="150" rx="6"/><rect x="751" y="159" width="29" height="150" rx="6"/><rect x="784" y="202" width="29" height="150" rx="6"/><rect x="817" y="187" width="29" height="150" rx="6"/></g>
+    <g fill="#43197a"><rect x="-14" y="190" width="39" height="120" rx="7"/><rect x="31" y="219" width="39" height="120" rx="7"/><rect x="76" y="208" width="39" height="120" rx="7"/><rect x="121" y="197" width="39" height="120" rx="7"/><rect x="166" y="226" width="39" height="120" rx="7"/><rect x="211" y="215" width="39" height="120" rx="7"/><rect x="256" y="204" width="39" height="120" rx="7"/><rect x="301" y="193" width="39" height="120" rx="7"/><rect x="346" y="222" width="39" height="120" rx="7"/><rect x="391" y="211" width="39" height="120" rx="7"/><rect x="436" y="200" width="39" height="120" rx="7"/><rect x="481" y="229" width="39" height="120" rx="7"/><rect x="526" y="218" width="39" height="120" rx="7"/><rect x="571" y="207" width="39" height="120" rx="7"/><rect x="616" y="196" width="39" height="120" rx="7"/><rect x="661" y="225" width="39" height="120" rx="7"/><rect x="706" y="214" width="39" height="120" rx="7"/><rect x="751" y="203" width="39" height="120" rx="7"/><rect x="796" y="192" width="39" height="120" rx="7"/></g>
+
+    <g class="aviao" style="animation-delay:-10s"><g transform="translate(330 136)"><g class="treme">
+      <path d="M46 0H66" stroke="#fff" stroke-width="2.500"/>
+      <g transform="translate(64 0)"><g class="faixa"><rect y="-13" width="238" height="26" rx="8" fill="#ffd23f"/><path d="M238-13l12 13l-12 13Z" fill="#ffd23f"/><text x="119" y="5.6" font-size="16" text-anchor="middle" style="fill:#3a1470">one building per month</text></g></g>
+      <path d="M44-3L52-17H40L30-6Z" fill="#ff6f9c"/><path d="M-2 0A22 12 0 0 1 20-12Q44-10 50 0Q44 9 20 10A22 11 0 0 1 -2 0Z" fill="#fff"/><path d="M12-9A14 9 0 0 1 24-12V-3H6Z" fill="#7fdcf2"/><path d="M16 2H36L30 15H22Z" fill="#ff6f9c"/>
+      <g transform="translate(-4 0)"><ellipse class="helice" rx="2.500" ry="14" fill="#ffd23f"/></g>
+    </g></g></g>
+
+    
+    <g transform="translate(52 225.56)">
+      <g fill="hsl(168 82% 62%)"><use href="#teto0"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(118 223.63)">
+      <g fill="hsl(215 82% 62%)"><use href="#teto1"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(184 224.09)">
+      <g fill="hsl(262 82% 62%)"><use href="#teto2"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(250 221.9)">
+      <g fill="hsl(309 82% 62%)"><use href="#teto0"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(316 225.56)">
+      <g fill="hsl(356 82% 62%)"><use href="#teto1"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(382 220.71)">
+      <g fill="hsl(203 82% 62%)"><use href="#teto2"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(448 210.37)">
+      <g fill="hsl(250 82% 62%)"><use href="#teto0"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(514 195.17)">
+      <g fill="hsl(297 82% 62%)"><use href="#teto1"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(580 195.84)">
+      <g fill="hsl(344 82% 62%)"><use href="#teto2"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(646 185.3)">
+      <g fill="hsl(191 82% 62%)"><use href="#teto0"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(712 176.14)">
+      <g fill="hsl(238 82% 62%)"><use href="#teto1"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+    <g transform="translate(778 118)">
+      <g fill="hsl(285 82% 62%)"><use href="#teto2"/><rect x="-27" width="54" height="190" rx="9"/></g>
+      <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
+      <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
+      <g transform="translate(0 -30)" opacity="1"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
+    </g>
+    
+
+    <rect y="250" width="830" height="340" fill="#38196b"/>
+    <g transform="translate(19 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(85 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(151 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(217 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(283 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(349 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(415 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(481 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(547 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(613 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(679 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(745 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g><g transform="translate(811 252)"><circle cx="-5" cy="-4" r="9" fill="#1f9d7c"/><circle cx="7" cy="-3" r="8" fill="#33c795"/></g>
+    <rect y="252" width="830" height="5" fill="#ffb36b"/>
+    
+    <text x="52" y="283" font-size="22" text-anchor="middle">J</text>
+    
+    <text x="118" y="283" font-size="22" text-anchor="middle">F</text>
+    
+    <text x="184" y="283" font-size="22" text-anchor="middle">M</text>
+    
+    <text x="250" y="283" font-size="22" text-anchor="middle">A</text>
+    
+    <text x="316" y="283" font-size="22" text-anchor="middle">M</text>
+    
+    <text x="382" y="283" font-size="22" text-anchor="middle">J</text>
+    
+    <text x="448" y="283" font-size="22" text-anchor="middle">J</text>
+    
+    <text x="514" y="283" font-size="22" text-anchor="middle">A</text>
+    
+    <text x="580" y="283" font-size="22" text-anchor="middle">S</text>
+    
+    <text x="646" y="283" font-size="22" text-anchor="middle">O</text>
+    
+    <text x="712" y="283" font-size="22" text-anchor="middle">N</text>
+    
+    <text x="778" y="283" font-size="22" text-anchor="middle">D</text>
+    
+    <rect y="293" width="830" height="60" fill="#190c3d"/>
+    <rect x="6" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="80" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="154" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="228" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="302" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="376" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="450" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="524" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="598" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="672" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="746" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/><rect x="820" y="317" width="38" height="4" rx="2" fill="#ffc61f" opacity=".75"/>
+
+    <g class="volta" style="animation-delay:-5s"><g transform="translate(0 282)"><g class="treme"><rect width="78" height="30" rx="9" fill="#2fc7c9"/><rect y="17" width="78" height="13" rx="6" fill="#1a9aa6"/><g fill="#e8fdff"><rect x="7" y="6" width="15" height="10" rx="3"/><rect x="26" y="6" width="15" height="10" rx="3"/><rect x="45" y="6" width="15" height="10" rx="3"/></g><circle cx="3" cy="22" r="3.500" fill="#fff3a8"/></g><g fill="#17132b" stroke="#fff" stroke-width="3"><circle cx="18" cy="31" r="7"/><circle cx="60" cy="31" r="7"/></g></g></g>
+    <g class="carro" style="animation-delay:-6s"><g transform="translate(0 283)">
+      <path d="M100 22L210 6V46L100 30Z" fill="url(#farol)"/>
+      <g class="treme"><g transform="translate(26 -30) scale(1.500)" stroke-linecap="round" stroke-linejoin="round">
+        <g id="lado"><path d="M7 21C3 20 3 16 4.6 12" fill="none" stroke="#c93a1d" stroke-width="3"/><path d="M10.14 3.32A5.4 5.4 0 1 1 5.76 2.07L6.7 9.6Z" fill="#ff6542"/></g>
+        <use href="#lado" transform="matrix(-1 0 0 1 32 0)"/>
+        <ellipse cx="16" cy="21.500" rx="10.600" ry="7.400" fill="#ff6542"/><circle cx="11.800" cy="20.200" r="3.700" fill="#fff"/><circle cx="20.200" cy="20.200" r="3.700" fill="#fff"/><circle cx="12.600" cy="20.400" r="2.300" fill="#2a1430"/><circle cx="21" cy="20.400" r="2.300" fill="#2a1430"/>
+      </g></g>
+      <path d="M4 38V20A8 8 0 0 1 12 12H24L30 6H34V12H78A20 20 0 0 1 98 28V38Z" fill="#ffc61f"/><rect y="28" width="102" height="13" rx="6.500" fill="#ff9d2e"/><circle cx="97" cy="24" r="4.500" fill="#fff"/>
+      <g fill="#17132b" stroke="#fff" stroke-width="4"><circle cx="24" cy="41" r="9"/><circle cx="78" cy="41" r="9"/></g>
+    </g></g>
+  </g>
+<style>@media (prefers-reduced-motion:reduce){#svg-main svg *{animation:none!important}}</style></svg></div></div></div></div></div></foreignObject></svg>
