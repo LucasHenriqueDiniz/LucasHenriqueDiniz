@@ -2687,8 +2687,8 @@
     <g transform="translate(758 62)"><circle class="lua" r="62" fill="#ffeeb0" opacity=".28"/><circle r="40" fill="#ffeeb0"/><g fill="#f3cf7e"><circle cx="-11" cy="-9" r="8"/><circle cx="12" cy="6" r="6"/><circle cx="-6" cy="17" r="4.5"/></g></g>
     <use class="nuvem" href="#algodao" y="112" opacity=".3" style="animation-delay:-14s"/><use class="nuvem" href="#algodao" y="138" opacity=".22" style="animation-delay:-44s"/>
 
-    <text x="30" y="66" font-size="52">11,502 contributions</text>
-    <text x="32" y="100" font-size="27" style="fill:#e6d2ff">in the last year</text>
+    <text x="30" y="66" font-size="52">11,555 contributions</text>
+    <text x="32" y="100" font-size="27" style="fill:#e6d2ff">in 2026</text>
 
     <g fill="#6a2a9c"><rect x="-8" y="156" width="29" height="150" rx="6"/><rect x="25" y="199" width="29" height="150" rx="6"/><rect x="58" y="184" width="29" height="150" rx="6"/><rect x="91" y="169" width="29" height="150" rx="6"/><rect x="124" y="212" width="29" height="150" rx="6"/><rect x="157" y="197" width="29" height="150" rx="6"/><rect x="190" y="182" width="29" height="150" rx="6"/><rect x="223" y="167" width="29" height="150" rx="6"/><rect x="256" y="210" width="29" height="150" rx="6"/><rect x="289" y="195" width="29" height="150" rx="6"/><rect x="322" y="180" width="29" height="150" rx="6"/><rect x="355" y="165" width="29" height="150" rx="6"/><rect x="388" y="208" width="29" height="150" rx="6"/><rect x="421" y="193" width="29" height="150" rx="6"/><rect x="454" y="178" width="29" height="150" rx="6"/><rect x="487" y="163" width="29" height="150" rx="6"/><rect x="520" y="206" width="29" height="150" rx="6"/><rect x="553" y="191" width="29" height="150" rx="6"/><rect x="586" y="176" width="29" height="150" rx="6"/><rect x="619" y="161" width="29" height="150" rx="6"/><rect x="652" y="204" width="29" height="150" rx="6"/><rect x="685" y="189" width="29" height="150" rx="6"/><rect x="718" y="174" width="29" height="150" rx="6"/><rect x="751" y="159" width="29" height="150" rx="6"/><rect x="784" y="202" width="29" height="150" rx="6"/><rect x="817" y="187" width="29" height="150" rx="6"/></g>
     <g fill="#43197a"><rect x="-14" y="190" width="39" height="120" rx="7"/><rect x="31" y="219" width="39" height="120" rx="7"/><rect x="76" y="208" width="39" height="120" rx="7"/><rect x="121" y="197" width="39" height="120" rx="7"/><rect x="166" y="226" width="39" height="120" rx="7"/><rect x="211" y="215" width="39" height="120" rx="7"/><rect x="256" y="204" width="39" height="120" rx="7"/><rect x="301" y="193" width="39" height="120" rx="7"/><rect x="346" y="222" width="39" height="120" rx="7"/><rect x="391" y="211" width="39" height="120" rx="7"/><rect x="436" y="200" width="39" height="120" rx="7"/><rect x="481" y="229" width="39" height="120" rx="7"/><rect x="526" y="218" width="39" height="120" rx="7"/><rect x="571" y="207" width="39" height="120" rx="7"/><rect x="616" y="196" width="39" height="120" rx="7"/><rect x="661" y="225" width="39" height="120" rx="7"/><rect x="706" y="214" width="39" height="120" rx="7"/><rect x="751" y="203" width="39" height="120" rx="7"/><rect x="796" y="192" width="39" height="120" rx="7"/></g>
@@ -2743,35 +2743,35 @@
       <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
     </g>
     
-    <g transform="translate(448 210.37)">
+    <g transform="translate(448 210.62)">
       <g fill="hsl(250 82% 62%)"><use href="#teto0"/><rect x="-27" width="54" height="190" rx="9"/></g>
       <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
       <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
       <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
     </g>
     
-    <g transform="translate(514 195.17)">
+    <g transform="translate(514 195.51)">
       <g fill="hsl(297 82% 62%)"><use href="#teto1"/><rect x="-27" width="54" height="190" rx="9"/></g>
       <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
       <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
       <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
     </g>
     
-    <g transform="translate(580 195.84)">
+    <g transform="translate(580 196.18)">
       <g fill="hsl(344 82% 62%)"><use href="#teto2"/><rect x="-27" width="54" height="190" rx="9"/></g>
       <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
       <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
       <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
     </g>
     
-    <g transform="translate(646 185.3)">
+    <g transform="translate(646 185.58)">
       <g fill="hsl(191 82% 62%)"><use href="#teto0"/><rect x="-27" width="54" height="190" rx="9"/></g>
       <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
       <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
       <g transform="translate(0 -30)" opacity="0"><g class="brilho"><use href="#faisca" transform="scale(2.3)"/></g></g>
     </g>
     
-    <g transform="translate(712 176.14)">
+    <g transform="translate(712 176.61)">
       <g fill="hsl(238 82% 62%)"><use href="#teto1"/><rect x="-27" width="54" height="190" rx="9"/></g>
       <rect x="-18" y="9" width="36" height="180" fill="url(#acesas)" transform="translate(0 0)"/>
       <rect x="-27" width="54" height="190" rx="9" fill="url(#sombra)"/>
